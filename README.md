@@ -1,97 +1,36 @@
-# Awesome-launch
+# [🚀 Awesome Launch](https://awesome-launch.com/)
 
-A directory for free and friendly communities to get eyes on your side projects!
+**A curated directory of free and friendly communities to showcase your side projects!**  
 
---------------------
+✨ **Now available as a [website](https://awesome-launch.com/)!** ✨  
+🔍 Enjoy a **better, searchable experience**—check it out!
 
-## Table of Contents  
+---
 
-- [Reddit](#reddit)  
-- [Twitter/X](#twitterx)  
-- [LinkedIn](#linkedin)  
-- [Hacker News](#hacker-news)  
-- [Product Hunt](#product-hunt)  
-- [Indie Hackers](#indie-hackers)  
-- [Dev.to](#devto)  
-- [BetaList](#betalist)  
-- [Showcase Platforms](#showcase-platforms)  
-- [Niche Communities](#niche-communities)  
-- [Launch Platforms](#launch-platforms)  
-- [Forums & Slack Groups](#forums--slack-groups)  
-- [Other Launch and Exposure Resources](#other-launch-and-exposure-resources)  
+## 📢 Explore the Directory  
 
-# Reddit
-* [r/Alphaandbetausers](https://www.reddit.com/r/Alphaandbetausers) - The perfect subreddit to launch on – low expectations, multiple daily posts
-* [r/indiebiz](https://www.reddit.com/r/indiebiz) - For startups to offer and share, not a ton of activity but at least you’ll get backlinks
-* [r/Linkbuilding](https://www.reddit.com/r/Linkbuilding) - Another good place to trade links, and no ban on self promotion
-* [r/MicroSaas](https://www.reddit.com/r/MicroSaas) - Software as a Service businesses run by a very small team, perfect for launching a SaaS
-* [r/Plugyourproduct](https://www.reddit.com/r/Plugyourproduct) - Promotion here is encouraged, but traffic is infrequent
-* [r/Promotereddit](https://www.reddit.com/r/Promotereddit) - Meant for cross promoting other subreddits, so create a subreddit for your own Saas or App and then share it here
-* [r/RoastMyStartup](https://www.reddit.com/r/RoastMyStartup) - Promotion here is encouraged, so perfect for launching here
-* [r/SideProject](https://www.reddit.com/r/SideProject) - Self promotion is encouraged, and is very active
-* [r/Smallbusiness](https://www.reddit.com/r/Smallbusiness) - Promotion here is permitted, traffic is active
-* [r/SoftwareAsAService](https://www.reddit.com/r/SoftwareAsAService) - Active subreddit where self promotion is allowed, if you are a SaaS then post here
-* [r/Startup](https://www.reddit.com/r/Startup) - This is a subreddit to bring people together and help startups get help with their business needs
-* [r/Startups](https://www.reddit.com/r/Startups) - “You MAY share your startup in the Monthly Share Your Startup thread”, very active and sharing is encouraged
+### 🔗 [Communities](./Communities.md)  
 
-# Twitter/X
-* [#BuildInPublic](https://twitter.com/hashtag/buildinpublic) - Use this hashtag to showcase the progress of your side project and engage with a community of creators.
-* [#SideProject](https://twitter.com/hashtag/sideproject) - Share your side projects and get feedback from others.
-* [#IndieDev](https://twitter.com/hashtag/IndieDev) - A place for indie developers to share their work, progress, and side projects.
+Find the best places to share, promote, and discuss your startup.  
 
-# LinkedIn
-* [Side Projects & Startups](https://www.linkedin.com/groups/11908947/) - A LinkedIn group for entrepreneurs to share their side projects and startups.
-* [Product Management](https://www.linkedin.com/groups/1965894/) - If you are launching a product, this group can help you get exposure within the product management community.
+### 🛠️ [Founder Tools](./FounderTools.md)  
 
-# Hacker News
-* [Hacker News](https://news.ycombinator.com/) - A popular community for tech founders and developers. Share your project in the "Show HN" section to get feedback and visibility.
-* [Show HN](https://news.ycombinator.com/show) - A place to share your side projects or startup with the Hacker News community.
+Discover essential resources to build, launch, and grow your product.  
 
-# Product Hunt
-* [Product Hunt](https://www.producthunt.com/) - A platform to launch and showcase new products. Engage with early adopters and get feedback from the community.
+### 💸 [Funding & Investors](./Funding.md)  
 
-# Indie Hackers
-* [Indie Hackers](https://www.indiehackers.com/) - A platform for independent entrepreneurs to share and promote their side projects, connect with like-minded people, and seek advice.
+Find out how to reach out to investors and secure funding.
 
-# Dev.to
-* [Dev.to](https://dev.to/) - A community for developers to share blog posts, tutorials, and side projects. It's great for visibility within the tech space.
+### 🌟 [Inspiration](./Inspiration.md)  
 
-# BetaList
-* [BetaList](https://betalist.com/) - A platform to showcase your beta product to early adopters. Get valuable feedback and potential users.
+Learn from successful entrepreneurs and their journeys.
 
-# Showcase Platforms
-* [Makerpad](https://www.makerpad.co/) - A community for no-code creators to showcase their projects, get feedback, and collaborate with others.
-* [Launching Next](https://www.launchingnext.com/) - A place to showcase your upcoming startup and get visibility among early adopters.
-* [F6S](https://www.f6s.com/) - A platform for startups to showcase their projects and connect with investors, partners, and customers.
-* [Angelist](https://angel.co/) - A platform where startups can showcase their company, find investors, and get users.
-* [Startup Stash](https://startupstash.com/) - A curated directory of resources and tools for startups, and a place to showcase your project.
+### 📚 [Learning Resources](./Learning.md)
 
-# Niche Communities
-* [Indie Hackers Growth](https://www.indiehackers.com/growth) - A niche group within Indie Hackers focused on sharing and growing small projects.
-* [Designer News](https://www.designernews.co/) - A community for designers, where you can share your design-related side projects and get feedback from other designers.
-* [UX Design](https://www.reddit.com/r/UXDesign/) - A subreddit focused on user experience and design, perfect for launching design-centric projects.
-* [NoCode](https://www.reddit.com/r/NoCode/) - A subreddit dedicated to no-code tools, where you can share your no-code side projects.
-* [ProductHunt Makers](https://www.producthunt.com/makers) - The Product Hunt Makers community where product creators share their work, get feedback, and support each other.
+Discover the best blogs, courses, and guides to help you build and scale your startup.
 
-# Launch Platforms
-* [Launchrock](https://www.launchrock.com/) - Create landing pages for your upcoming startup and grow your email list before you launch.
-* [Capterra](https://www.capterra.com/) - A platform where software products can be reviewed and featured. Ideal for SaaS businesses.
-* [Crunchbase](https://www.crunchbase.com/) - A business information platform where you can list your startup and track your progress.
-* [GetApp](https://www.getapp.com/) - A site to list and promote your software products to businesses and decision-makers.
-* [SaaSworthy](https://www.saasworthy.com/) - A platform to list, compare, and review SaaS products.
+---
 
-# Forums & Slack Groups
-* [GrowthHackers](https://growthhackers.com/) - A community of marketers and entrepreneurs who share strategies for growing side projects.
-* [Side Project Club](https://www.sideprojectclub.com/) - A Slack group where side project creators share their work and give each other feedback.
-* [Startups.com](https://www.startups.com/community) - A startup community that provides support and feedback on side projects and startups.
-* [Launch Club](https://www.launchclub.io/) - A Slack group for makers and creators to get feedback, help, and support.
-* [TechCrunch Disrupt](https://techcrunch.com/events/disrupt/) - Submit your side project to the annual Disrupt event to get exposure to investors and tech enthusiasts.
+💡 *Want to suggest a resource? Open a PR or issue on GitHub!*  
 
-# Other Launch and Exposure Resources
-* [AppSumo](https://appsumo.com/) - A platform for launching digital products and SaaS businesses to a large audience of entrepreneurs.
-* [BetaTesting](https://www.betateesting.com/) - A site to find beta testers for your app or side project before launch.
-* [Kickstarter](https://www.kickstarter.com/) - A popular crowdfunding platform for physical products or creative projects looking for funding.
-* [Teespring](https://www.teespring.com/) - A platform to create and sell custom merchandise for your side project or brand.
-* [Dribbble](https://dribbble.com/) - A community for creative professionals where you can share design projects and get exposure.
-* [Behance](https://www.behance.net/) - A platform for designers and creative professionals to showcase their portfolio and side projects.
-
+[![Twitter](https://img.shields.io/badge/twitter-soGeneri-blue.svg)](https://twitter.com/soGeneri)
